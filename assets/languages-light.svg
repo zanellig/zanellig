@@ -1,26 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="192" viewBox="0 0 400 192" role="img">
-  <title>Personal repos: TypeScript 74%, Python 14%, JavaScript 3.3%, Java 3.3%, Rust 3.0%, Shell 1.9%. cogniarg: TypeScript 69%, Python 27%, JavaScript 2.2%, Shell 1.0%, PLpgSQL 0.7%, Rust 0.2%</title>
+  <title>Personal repos: TypeScript 68%, Python 20%, JavaScript 3.8%, Java 3.0%, Rust 2.7%, Shell 1.8%. cogniarg: TypeScript 70%, Python 26%, JavaScript 1.6%, Shell 1.0%, PLpgSQL 0.7%, Rust 0.2%</title>
   <text x="116" y="12" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="start">TypeScript</text>
   <text x="210" y="12" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="start">Python</text>
   <text x="300" y="12" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="start">Also</text>
   <text x="0" y="54" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#24292f" text-anchor="start">Personal repos</text>
-  <text x="0" y="72" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="start">579k lines</text>
-  <text x="116" y="70" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="32" font-weight="600" fill="#24292f" text-anchor="start">74%</text>
-  <text x="210" y="70" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="32" font-weight="600" fill="#57606a" text-anchor="start">14%</text>
+  <text x="0" y="72" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="start">631k lines</text>
+  <text x="116" y="70" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="32" font-weight="600" fill="#24292f" text-anchor="start">68%</text>
+  <text x="210" y="70" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="32" font-weight="600" fill="#57606a" text-anchor="start">20%</text>
   <text x="300" y="38" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="start">JavaScript</text>
-  <text x="400" y="38" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="end">3.3%</text>
+  <text x="400" y="38" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="end">3.8%</text>
   <text x="300" y="54" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="start">Java</text>
-  <text x="400" y="54" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="end">3.3%</text>
+  <text x="400" y="54" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="end">3.0%</text>
   <text x="300" y="70" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="start">Rust</text>
-  <text x="400" y="70" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="end">3.0%</text>
+  <text x="400" y="70" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="end">2.7%</text>
   <text x="300" y="86" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="start">Shell</text>
-  <text x="400" y="86" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="end">1.9%</text>
+  <text x="400" y="86" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="end">1.8%</text>
   <text x="0" y="142" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#24292f" text-anchor="start">cogniarg</text>
-  <text x="0" y="160" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="start">682k lines</text>
-  <text x="116" y="158" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="32" font-weight="600" fill="#24292f" text-anchor="start">69%</text>
-  <text x="210" y="158" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="32" font-weight="600" fill="#57606a" text-anchor="start">27%</text>
+  <text x="0" y="160" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="start">692k lines</text>
+  <text x="116" y="158" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="32" font-weight="600" fill="#24292f" text-anchor="start">70%</text>
+  <text x="210" y="158" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="32" font-weight="600" fill="#57606a" text-anchor="start">26%</text>
   <text x="300" y="126" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="start">JavaScript</text>
-  <text x="400" y="126" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="end">2.2%</text>
+  <text x="400" y="126" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="end">1.6%</text>
   <text x="300" y="142" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="start">Shell</text>
   <text x="400" y="142" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="end">1.0%</text>
   <text x="300" y="158" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="start">PLpgSQL</text>
