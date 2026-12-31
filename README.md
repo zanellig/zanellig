@@ -22,6 +22,7 @@ i enjoy exploring new technologies, understanding how things work under the hood
 ## open source contributions
 
 - **[safe-email-html](https://github.com/cogniarg/safe-email-html)**: render untrusted inbound email HTML without letting the sender run code, track the reader, or disguise where a link goes. extracted from the email platform I built at Cogniar. [on npm](https://www.npmjs.com/package/safe-email-html).
+- **[spicetify](https://github.com/spicetify/cli/pull/4102)**: fixed a startup stall that could leave extensions and the Marketplace unloaded when Spotify opened, and [guarded the `Toggle` component lookup](https://github.com/spicetify/cli/pull/4105) against missing exports. merged, shipped in 2.47.0
 - **[headroom](https://github.com/headroomlabs-ai/headroom/pull/731)**: made `headroom wrap codex` respect `CODEX_HOME`, centralizing Codex config path resolution, with regression tests. merged, shipped in 0.25.0
 - **[drizzle-orm](https://github.com/drizzle-team/drizzle-orm/pull/4865)**: make the `zod` schema factory use the caller's custom `zod` instance. [ported to v1](https://github.com/drizzle-team/drizzle-orm/issues/6594)
 
